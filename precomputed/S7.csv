@@ -1,0 +1,9 @@
+﻿extra,target,stage,split,eligible,excluded_at_step
+I,C,ordinary_perfect,50,112,0
+I,C,same_pass,8,51,61
+I,C,same_first,4,44,7
+I,C,extra_perfect,4,44,0
+C,I,ordinary_perfect,61,112,0
+C,I,same_pass,19,62,50
+C,I,same_first,12,52,10
+C,I,extra_perfect,11,51,1

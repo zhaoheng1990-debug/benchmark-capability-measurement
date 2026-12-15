@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and identify the exact revision of these materials used."
+title: "The Limits of Benchmark-Based Capability Measurement"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Heng
+version: "0.8.1"

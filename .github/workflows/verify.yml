@@ -1,0 +1,24 @@
+name: Reproduce archived results
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check inputs and reference results
+        run: |
+          python3 --version
+          python3 -I -B -m unittest discover -s tests -v
+      - name: Recompute manuscript results
+        run: |
+          python3 -I reproduce.py
+          python3 -I independent_check.py
+          python3 -I rank_tables.py
+          python3 -I directory_check.py
+          python3 -I main_check.py

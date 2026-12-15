@@ -1,0 +1,11 @@
+analysis,status,qualification
+original forecast,unverified here,original prospective status not established by replay
+Fig 2 and alternative targets,retrospective,cases chosen after inspection
+ranking and decomposition,retrospective,selected contrasts
+S4 full panel and score subgroups,retrospective,world holdout for fitting only
+S7 record refinement,retrospective,conditional counts
+cross-prompt choice on perfect pairs,post-outcome,rule designed after inspecting archived outcomes
+ordinary extension,retrospective,analytic expectation
+logit margin choice,retrospective,archived scores
+S9 single-question comparison,fixed before replay,archive already known
+S9 sensitivity analyses,fixed before replay,archive already known

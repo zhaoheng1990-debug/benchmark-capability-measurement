@@ -1,0 +1,7 @@
+﻿kind,target,history,auxiliary,direct,gap_pp
+primary,C,94.0,94.5,94.5,0.00
+primary,I,93.0,93.75,95.0,-1.12
+remove_gold,C,100.0,99.75,99.75,0.00
+remove_gold,I,99.5,98.75,99.5,-0.67
+upper,C,91.0,98.0,101.0,
+upper,I,89.0,95.0,105.0,

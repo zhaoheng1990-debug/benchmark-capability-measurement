@@ -1,0 +1,5 @@
+* text=auto eol=lf
+/input/** -text
+/precomputed/** -text
+/directory.csv -text
+/native_links.csv -text
