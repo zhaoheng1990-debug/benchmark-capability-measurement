@@ -1,10 +1,28 @@
 # The Limits of Benchmark-Based Capability Measurement
 
+## v0.9.4 independent replication package
+
+[Download BCI_v0.9.4_Replication.zip](https://github.com/zhaoheng1990-debug/benchmark-capability-measurement/releases/download/v0.9.4/BCI_v0.9.4_Replication.zip) · [Release notes](https://github.com/zhaoheng1990-debug/benchmark-capability-measurement/releases/tag/v0.9.4)
+
+Choose the named attachment under **Assets**. GitHub's automatic source archives contain the repository snapshot. Extract the attachment and run the following command in the directory containing REPLICATION.md with Python 3.11 or later and assertions enabled.
+
+~~~sh
+python run.py
+~~~
+
+The offline replay uses the Python standard library. It checks the archived records, inspection budgets, matched deletions and packing certificates. Figure generation and historical Coq checks are optional and documented in REPLICATION.md. This retrospective analysis reuses archived observations. It does not train or query models.
+
+**SHA-256** `305deb0e6c85a2471104b504e8be83179716415dfff7ac46fedd4abe46d04fb8`
+
+The package supplements the [frozen v0.8.1 materials](https://github.com/zhaoheng1990-debug/benchmark-capability-measurement/tree/8dade16d6a9133fd4813596b369734122f0ecf34). Existing terms remain unchanged.
+
+## Repository files for v0.8.1
+
 **Heng Zhao · Reproduction materials for manuscript v0.8.1**
 
 Can identical benchmark records support different outcomes under another test condition? Of 124 paired states with the same four ordinary first choices, 57 differed on the joint menu test. These pairs span 48 worlds. The repository lets you find the pairs and check whether extra information changed which state was chosen.
 
-## Run offline
+## Run v0.8.1 offline
 
 Download ZIP, extract it, and open a terminal in the folder containing this file. Use CPython 3.11 or 3.12 with the standard library. No package installation, GPU, API keys or original project directories are required. Substitute python3 or py -3.12 for python where appropriate.
 
